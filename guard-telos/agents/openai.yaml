@@ -1,0 +1,4 @@
+interface:
+  display_name: "Guard Telos"
+  short_description: "Keep long-running work bound to purpose"
+  default_prompt: "Use $guard-telos to keep this work bound to its intended outcome and stop drift."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Write Technical Prose"
+  short_description: "Clear, exact technical docs without semantic drift"
+  default_prompt: "Use $write-technical-prose to rewrite this technical document without changing facts."
